@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+
+# Local model weights
+Llama-3.1-8B-Instruct/
+Llama-Guard-3-8B/
+
+# Datasets and generated data
+/data/train_data/
+/data/mixed/
+/data/*.json
+/data/*.jsonl
+/safe_test/*.csv
+/safe_test/results/
+
+# Experiment outputs
+/llama_output/
+/llama_sort_results/
+/scaling/
+/llama_asr_comp*
+/llama_asr_comparison*.pdf
+/wandb/
+/logs/
+
+# Temporary scripts and logs
+/temp_script*
+*.log
+nohup.out
+tea_debug.log
+
+# OS/editor
+.DS_Store
+.vscode/
